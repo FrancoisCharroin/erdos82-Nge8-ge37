@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this witness or verification suite, please cite it as below."
+title: "Explicit 36-vertex witness for Erdos Problem #82 (N_{>=8} >= 37)"
+version: "1.0.0"
+date-released: "2026-12-07"
+authors:
+  - family-names: "Charroin"
+    given-names: "Francois"
+license: "MIT"
+keywords:
+  - "Erdos Problem 82"
+  - "induced regular subgraphs"
+  - "Ramsey theory"
+  - "graph theory"
+references:
+  - type: software
+    title: "Witness for N_{>=7} >= 31 (F(30) <= 6) - Erdos Problem #82"
+    doi: "10.5281/zenodo.24908196"
