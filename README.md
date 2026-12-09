@@ -70,7 +70,7 @@ python3 verifiers/verify_milp.py data/witness_ge8_n36_primary.g6 8
 ## 4. References
 
 - P. Erdős, S. Fajtlowicz, and W. Staton, *Degree sequences in triangle-free graphs*, Discrete Math. **92** (1991), 85–88 (Erdős Problem #82, posed 1988).
-- PW Dyson and B. D. McKay, *Induced regular subgraphs* (2026), [arXiv:2604.08215](https://arxiv.org/abs/2604.08215).
+- P.W. Dyson and B. D. McKay, *Induced regular subgraphs* (2026), [arXiv:2604.08215](https://arxiv.org/abs/2604.08215).
 - B. Levy, *Constructive bounds for induced regular subgraphs* (2026), [arXiv:2608.08169](https://arxiv.org/abs/2608.08169).
 - F. Charroin, *Witness for $N_{\ge 7} \ge 31$ ($F(30) \le 6$) — Erdős Problem #82* (2026), [DOI: 10.5281/zenodo.24908196](https://doi.org/10.5281/zenodo.24908196).
 - OEIS [A394563](https://oeis.org/A394563) ($N_{\ge k}$) and [A390257](https://oeis.org/A390257) ($F(n)$).
